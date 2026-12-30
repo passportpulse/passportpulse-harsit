@@ -9,4 +9,5 @@ export const navigationLinks = [
   { id: 9, label: "Auction", path: "/auction" },
   { id: 8, label: "Join Our Network", path: "/join-us" },
   { id: 9, label: "Contact", path: "/contact" },
+  { id: 10, label: "Our Product", path: "/our-product" },
 ];
